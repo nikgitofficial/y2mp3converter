@@ -1,0 +1,8 @@
+venv/
+venv312/
+downloads/
+__pycache__/
+*.pyc
+.env
+project_export.txt
+settings.json
